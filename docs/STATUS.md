@@ -50,6 +50,8 @@ Straßen-Eckpunkte, Bank-Figur, REPAIR/Turn-Karte je Form, Tagesbonus grün (vor
 
 ## Für dich (Mensch)
 
+- **Auto-Deploy GitHub Pages (einmalig auf dem Mac mit Unity):** `cp Tools/pre-push.hook.sh .git/hooks/pre-push && chmod +x .git/hooks/pre-push` (mit git-lfs). Danach baut jeder `git push` von master mit Spieländerungen im Hintergrund das Release und veröffentlicht es (`Tools/deploy-pages.mjs` → Branch `web` → Workflow → https://lepro10.github.io/japanMap/). Manuell: `node Tools/deploy-pages.mjs`. Aus: `JM_NO_DEPLOY=1`. Bis zum ersten Deploy zeigt die Seite noch den alten Prototyp. **Ungeprüft:** Auf dem Rechner, der das schrieb, ist kein Unity installiert — noch nie gelaufen; Brotli/Fallback von Web.data auf Pages ungetestet.
+
 U. **Neues UI anspielen (15 Min.):** http://127.0.0.1:8092 (läuft schon; sonst `node Tools/serve-web.mjs --preview`), privates
    Fenster. Bitte je Punkt „ok" oder was stört: Titel · Esc-Menü (Kacheln, Q/E) · Garage (Auto antippen, kaufen) · Karte (M,
    Punkt antippen) · Fahren (Tacho, Minikarte, Drift-Telop, Burst = Shift doppelt, K = alle Tasten) · ein Rennen bis zum
