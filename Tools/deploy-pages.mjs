@@ -2,7 +2,7 @@
 //   node Tools/deploy-pages.mjs              # build release, then publish
 //   node Tools/deploy-pages.mjs --no-build   # publish the existing Builds/Web
 // How: Builds/Web is force-pushed as a single commit to the orphan branch `web`;
-// .github/workflows/deploy-pages.yml serves that branch via GitHub Pages.
+// then `gh workflow run` starts .github/workflows/deploy-pages.yml, which serves that branch via GitHub Pages.
 // (Unity cannot build on GitHub's runners without a license, so the build stays local.)
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdtempSync, cpSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
@@ -30,6 +30,8 @@ try {
   git('add', '-A');
   git('-c', 'user.name=japanMap-deploy', '-c', 'user.email=deploy@users.noreply.github.com', 'commit', '-q', '-m', `Web build of ${head}`);
   git('push', '-q', '--force', remote, 'web');
+  // A push to `web` cannot start the workflow (that branch holds no workflow file), so start it on master.
+  sh('gh', ['workflow', 'run', 'deploy-pages.yml', '--ref', 'master'], { cwd: ROOT });
   writeFileSync(join(ROOT, 'Builds', '.last-deployed'), head);
   console.log(`DEPLOY OK · ${head} pushed to branch web → https://lepro10.github.io/japanMap/ (live in ~1 min)`);
 } catch (e) { console.log('DEPLOY FAILED · ' + (e.stderr || e.message)); process.exit(1); }

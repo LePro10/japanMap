@@ -1,12 +1,10 @@
 # Serves the Unity web build. Tools/deploy-pages.mjs builds locally (Unity needs a
 # license, which GitHub's runners do not have) and force-pushes Builds/Web to the
-# branch `web`; every push there goes live on GitHub Pages.
+# branch `web` and then starts this workflow (workflow_dispatch) on master.
 # (The old Three.js prototype is no longer published.)
 name: Deploy Unity web build to GitHub Pages
 
 on:
-  push:
-    branches: [web]
   workflow_dispatch:
 
 permissions:
