@@ -16,6 +16,7 @@ MonoBehaviour:
   - 127.0.0.1
   - local
   - trycloudflare.com
+  - lepro10.github.io
   pauseGameDuringAd: 1
   accountAvailableResponse: 0
   linkAccountResponse: 0
