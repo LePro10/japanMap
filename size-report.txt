@@ -1,0 +1,30 @@
+date        2026-12-03 11:08
+unity       6000.6.4f1
+type        release
+build time  372 s
+total       75.78 MB in 106 files
+start       18.87 MB (streamed later 56.90 MB)
+largest:
+     15.74 MB  StreamingAssets/terrain.jmt
+      8.75 MB  Build/Web.data.unityweb
+      6.90 MB  Build/Web.wasm.unityweb
+      4.23 MB  StreamingAssets/aa/WebGL/duplicateassetisolation_assets_all_c32de0b5d3b16bab109a5b009ab386ce.bundle
+      3.58 MB  StreamingAssets/aa/WebGL/world_scenes_world_vegetation_1f63953ea40d784bd471c249c66bb3ec.bundle
+      3.28 MB  StreamingAssets/aa/WebGL/places_scenes_place_tokyo_f7c08b2762c01bef5c1471864f4a6aef.bundle
+      3.01 MB  StreamingAssets/terrain.jmtz
+      2.10 MB  StreamingAssets/terrain-detail.jmt
+      1.96 MB  StreamingAssets/aa/WebGL/life_assets_life_figures_e98ad070947b629b2e1d88aeb2661535.bundle
+      1.26 MB  StreamingAssets/aa/WebGL/world_scenes_world_water_paddies_0d249422a670a6793ed255e148aa73c5.bundle
+start data  15.02 MB raw, largest:
+      1.01 MB  Resources/unity_builtin_extra
+      0.66 MB  Assets/_Project/Scenes/Game.unity
+      0.54 MB  Assets/_Project/Data/Roads/Road_1_-1.asset
+      0.45 MB  Assets/_Project/Data/Roads/Verge_1_-1.asset
+      0.36 MB  Assets/_Project/Data/Roads/Road_0_-1.asset
+      0.30 MB  Assets/_Project/Data/Roads/Verge_0_-1.asset
+      0.28 MB  Assets/_Project/Data/Roads/RoadNetwork.asset
+      0.27 MB  Packages/com.unity.render-pipelines.universal/Shaders/Terrain/TerrainLit.shader
+      0.27 MB  Packages/com.unity.render-pipelines.universal/Textures/SMAA/AreaTex.tga
+      0.26 MB  Assets/_Project/Data/UI/RuntimeTheme.tss
+      0.25 MB  Assets/_Project/Data/Roads/Road_0_-2.asset
+      0.23 MB  Assets/_Project/Art/Library/props/SM_Greenhouse_Open.fbx
